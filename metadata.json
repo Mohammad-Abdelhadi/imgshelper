@@ -1,0 +1,5 @@
+{
+  "name": "Imgs Helper: AI-Enhanced Image Compression",
+  "description": "A professional tool to convert and compress images to WebP, JPEG, or PNG formats with adjustable quality. Features AI-powered suggestions from Gemini to help you choose the best compression settings for each image.",
+  "requestFramePermissions": []
+}
